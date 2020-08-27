@@ -16,6 +16,7 @@
 * [Rspec-rails examples](https://github.com/eliotsykes/rspec-rails-examples)
 * [Examples from the book Everyday Rails Rspec](https://github.com/everydayrails/everydayrails-rspec-2017/tree/master/spec)
 * [Blog articles from Code with Json](https://www.codewithjason.com/articles/)
+* [Kyletcarlson gist with tons of examples of what you can (should?) test in a model](https://gist.github.com/kyletcarlson/6234923)
 
 ##  FactoryBot (replaces FactoryGirl)
 * [Official doc](https://github.com/thoughtbot/factory_bot/blob/master/GETTING_STARTED.md)
