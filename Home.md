@@ -15,6 +15,7 @@
 * [Rspec cheatsheet](https://devhints.io/rspec)
 * [Rspec best practices](https://github.com/abinoda/rspec-best-practices)
 * [Rspec-rails examples](https://github.com/eliotsykes/rspec-rails-examples)
+* [More examples](https://github.com/awesomefoundation/awesomebits/tree/master/spec)
 * [Examples from the book Everyday Rails Rspec](https://github.com/everydayrails/everydayrails-rspec-2017/tree/master/spec)
 * [Blog articles from Code with Json](https://www.codewithjason.com/articles/)
 * [Kyletcarlson gist with tons of examples of what you can (should?) test in a model](https://gist.github.com/kyletcarlson/6234923)
