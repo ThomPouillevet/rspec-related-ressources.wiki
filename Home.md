@@ -3,6 +3,7 @@
 2. [General ressources](#general-ressources)
 3. [Shoulda matcher gem](#shoulda-matcher-gem-to-refacto-tests)
 4. [Faker gem](#faker-gem-to-generate-fake-data-in-tests)
+5. [Tests performance](#tests-performance)
 
 ***
 
@@ -31,4 +32,7 @@
 ## [Shoulda matcher gem (to refacto tests)](https://github.com/thoughtbot/shoulda-matchers)
 
 ## [Faker gem (to generate fake data in tests)](https://github.com/faker-ruby/faker)
+
+## Tests performance
+* [How i reduced the runtime of an rspec test suite by 15%](https://dev.to/beetlehope/how-i-reduced-the-runtime-of-an-rspec-test-suite-by-15-5ed1)
 
